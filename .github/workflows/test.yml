@@ -1,0 +1,16 @@
+name: Runner Test
+
+on:
+  push:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+
+    steps:
+      - name: Test runner
+        run: echo "Runner is working"
